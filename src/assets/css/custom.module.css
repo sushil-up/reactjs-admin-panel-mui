@@ -1,0 +1,230 @@
+body {
+  background: white;
+}
+h3 {
+  color: black;
+  font-family: "Roboto", sans-serif;
+}
+.appbar {
+  position: relative !important;
+  background: white !important;
+}
+body .searchInput {
+  width: 376px;
+}
+.mainContent {
+  width: 100%;
+}
+.topRightContent {
+  margin-left: auto;
+}
+body .searchInput input {
+  padding: 3px !important;
+}
+.topRightContent button {
+  background: hsl(0deg 0% 96%);
+  color: #686868;
+  border-radius: 8px;
+  margin: 0 7px;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: block;
+}
+
+.cardContent {
+  background-color: white;
+  box-shadow: 0px 2px 1px -1px rgb(0 0 0 / 20%),
+    0px 1px 1px 0px rgb(0 0 0 / 14%), 0px 1px 3px 0px rgb(0 0 0 / 12%);
+  padding: 10px 16px;
+  min-height: 24rem;
+  margin-top: 15px;
+}
+.cardContent:nth-child(1) {
+  margin-top: 0px;
+}
+.cardInner h4 {
+  margin: 0px;
+}
+.alertOuter {
+  background-color: white;
+}
+.alertOuter .alertInner {
+  padding: 6px 16px;
+  color: rgb(0 0 0);
+  box-shadow: 0px 1px 1px 1px #ccc;
+  background-color: rgb(255 255 255);
+  margin-top: 13px;
+}
+.alertOuter svg {
+  color: rgb(0 0 0);
+}
+
+.cardContent h2 {
+  margin: 0;
+  font-weight: 500;
+  margin-top: 9px;
+}
+.upcomingEvents h4 {
+  font-size: 11px;
+  color: black;
+}
+.upcomingEvents p {
+  font-size: 12px;
+  font-size: 12px;
+  color: black;
+  margin: 0;
+}
+.upcomingEventsDate {
+  flex: 0 1 !important;
+  white-space: nowrap;
+  font-size: 12px !important;
+  color: black !important;
+  padding: 10px !important;
+}
+body .upcomingEvents {
+  padding: 6px 5px;
+}
+
+.upcomingEvents .timelineDots {
+  background-color: black;
+}
+.welcomeUserWidget {
+  display: flex;
+  position: relative;
+}
+.sunIcon {
+  position: absolute;
+  right: 14px;
+  top: 20px;
+}
+.welcomeUserWidget ul {
+  color: gray;
+  font-size: 12px;
+  list-style: none;
+  float: right;
+  font-weight: 100;
+}
+
+.DashLeftContent h2 {
+  font-weight: 500;
+  margin: 0px;
+}
+.pdt0 {
+  padding-top: 0;
+}
+
+.dashCardOut p {
+  line-height: 30px;
+  margin-top: 0;
+}
+.dashCardOut {
+  margin-bottom: 15px;
+}
+.activityOut {
+  background-color: transparent;
+}
+.activityOut,
+.recentClosingOut {
+  box-shadow: none !important;
+}
+
+.statusButton {
+  border-radius: 21px !important;
+  background: #000 !important;
+  color: white !important;
+  text-transform: capitalize !important;
+  padding: 8px 16px !important;
+}
+.recentClosingOut thead th {
+  font-weight: 600 !important;
+}
+.sidbarMenu span {
+  font-size: 12px;
+}
+.sidbarMenu svg {
+  width: 40px;
+}
+.searchInput legend {
+  height: 27px;
+}
+.currentUser {
+  display: flex;
+}
+.currentUser {
+  display: flex;
+  font-size: 13px;
+  text-align: right;
+  list-style: none;
+  justify-content: space-around;
+  padding: 0;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.currentUser li {
+  padding: 0 6px;
+  color: black;
+  line-height: 17px;
+}
+.rightIconspad0 {
+  padding: 0;
+  background-color: transparent !important;
+}
+
+/*login form*/
+.login-form {
+  padding-left: 9rem !important;
+}
+.inputField > div {
+  border: none !important;
+  border-bottom: 2px solid #000 !important;
+  border-radius: 0px;
+  margin-top: 23px;
+  padding: 0;
+}
+.loginOuter {
+  align-items: center;
+}
+.login-form button {
+  background-color: #000;
+  width: 100%;
+  border-radius: 21px;
+  margin-top: 32px;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 15px 11px;
+  margin-bottom: 23px;
+}
+.login-form button:hover {
+background-color: #941D1D;
+
+}
+
+
+.restPass {
+  width: 100%;
+  justify-content: center;
+}
+
+.custom_restPass a {
+  color: black;
+  font-weight: 600;
+}
+.custom_restPass a:hover {
+  color: blue;
+}
+.mainLogo{
+  margin: 16px 19px 37px;
+}
+.loginImg{
+  max-width: 90%;
+  margin: 0 auto;
+  display: block;
+}
+.greyBack{
+  background-color:#141b25;
+  height: 100vh;
+}
